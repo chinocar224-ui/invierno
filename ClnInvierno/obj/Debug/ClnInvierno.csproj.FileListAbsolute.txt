@@ -1,0 +1,11 @@
+C:\SIS457\Invierno2026_v2\ClnInvierno\bin\Debug\ClnInvierno.dll
+C:\SIS457\Invierno2026_v2\ClnInvierno\bin\Debug\ClnInvierno.pdb
+C:\SIS457\Invierno2026_v2\ClnInvierno\bin\Debug\CadInvierno.dll
+C:\SIS457\Invierno2026_v2\ClnInvierno\bin\Debug\EntityFramework.dll
+C:\SIS457\Invierno2026_v2\ClnInvierno\bin\Debug\CadInvierno.pdb
+C:\SIS457\Invierno2026_v2\ClnInvierno\bin\Debug\CadInvierno.dll.config
+C:\SIS457\Invierno2026_v2\ClnInvierno\obj\Debug\ClnInvierno.csproj.AssemblyReference.cache
+C:\SIS457\Invierno2026_v2\ClnInvierno\obj\Debug\ClnInvierno.csproj.CoreCompileInputs.cache
+C:\SIS457\Invierno2026_v2\ClnInvierno\obj\Debug\ClnInvie.07CFE103.Up2Date
+C:\SIS457\Invierno2026_v2\ClnInvierno\obj\Debug\ClnInvierno.dll
+C:\SIS457\Invierno2026_v2\ClnInvierno\obj\Debug\ClnInvierno.pdb

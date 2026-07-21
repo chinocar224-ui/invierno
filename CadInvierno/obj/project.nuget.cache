@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qfti/SsTLFA=",
+  "success": true,
+  "projectFilePath": "C:\\SIS457\\Invierno2026_v2\\CadInvierno\\CadInvierno.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\chino\\.nuget\\packages\\entityframework\\6.4.4\\entityframework.6.4.4.nupkg.sha512"
+  ],
+  "logs": []
+}

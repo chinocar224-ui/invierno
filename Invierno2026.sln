@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11919.86 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CadInvierno", "CadInvierno\CadInvierno.csproj", "{7ADCD76B-0B7C-4F6E-A770-4818756C6F04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClnInvierno", "ClnInvierno\ClnInvierno.csproj", "{376EF12C-7A12-49AE-B3DF-DE65EF134332}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CpInvierno", "CpInvierno\CpInvierno.csproj", "{0B33E0DB-F4F4-4495-9FEE-980AC2CE1856}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7ADCD76B-0B7C-4F6E-A770-4818756C6F04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7ADCD76B-0B7C-4F6E-A770-4818756C6F04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7ADCD76B-0B7C-4F6E-A770-4818756C6F04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7ADCD76B-0B7C-4F6E-A770-4818756C6F04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{376EF12C-7A12-49AE-B3DF-DE65EF134332}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{376EF12C-7A12-49AE-B3DF-DE65EF134332}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{376EF12C-7A12-49AE-B3DF-DE65EF134332}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{376EF12C-7A12-49AE-B3DF-DE65EF134332}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B33E0DB-F4F4-4495-9FEE-980AC2CE1856}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B33E0DB-F4F4-4495-9FEE-980AC2CE1856}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B33E0DB-F4F4-4495-9FEE-980AC2CE1856}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B33E0DB-F4F4-4495-9FEE-980AC2CE1856}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

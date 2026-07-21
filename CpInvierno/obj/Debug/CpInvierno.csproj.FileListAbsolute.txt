@@ -1,0 +1,17 @@
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\CpInvierno.exe.config
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\CpInvierno.exe
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\CpInvierno.pdb
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\EntityFramework.SqlServer.dll
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\EntityFramework.dll
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\ClnInvierno.dll
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\CadInvierno.dll
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\ClnInvierno.pdb
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\CadInvierno.pdb
+C:\SIS457\Invierno2026_v2\CpInvierno\bin\Debug\CadInvierno.dll.config
+C:\SIS457\Invierno2026_v2\CpInvierno\obj\Debug\CpInvierno.csproj.AssemblyReference.cache
+C:\SIS457\Invierno2026_v2\CpInvierno\obj\Debug\CpInvierno.FrmCanal.resources
+C:\SIS457\Invierno2026_v2\CpInvierno\obj\Debug\CpInvierno.csproj.GenerateResource.cache
+C:\SIS457\Invierno2026_v2\CpInvierno\obj\Debug\CpInvierno.csproj.CoreCompileInputs.cache
+C:\SIS457\Invierno2026_v2\CpInvierno\obj\Debug\CpInvierno.csproj.Up2Date
+C:\SIS457\Invierno2026_v2\CpInvierno\obj\Debug\CpInvierno.exe
+C:\SIS457\Invierno2026_v2\CpInvierno\obj\Debug\CpInvierno.pdb
